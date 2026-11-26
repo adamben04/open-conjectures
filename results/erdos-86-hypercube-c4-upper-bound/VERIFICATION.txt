@@ -1,0 +1,21 @@
+Exact Rust replay (integer arithmetic with overflow checks):
+Checked 13150453 completions (3312331 scores); max 22827015336133476/38400000000000000 = 0.594453524378...; winner (3ad, d7e, e7)
+
+Independent Python graph/conditional-moment audit (integer and Fraction arithmetic):
+Independent bit-exact replay of maximizer: 22827015336133476 / 38400000000000000
+Q4: 24 edges; 1 Q4s; exact root moment identity = 237781118894787/400000000000000; all independent-copy moments nonnegative
+Q5: 56 edges; 10 Q4s; exact root moment identity = 7133430502749239/12000000000000000; all independent-copy moments nonnegative
+Q6: 132 edges; 60 Q4s; exact root moment identity = 684016377584075261/1152000000000000000; all independent-copy moments nonnegative
+Q9: 1532 edges; 4032 Q4s; exact root moment identity = 45751710563051030801/77414400000000000000; all independent-copy moments nonnegative
+Q7: 224 edges; 280 Q4s; exact root moment identity = 928120153323113/1600000000000000; all independent-copy moments nonnegative
+Q10: 2560 edges; 13440 Q4s; exact root moment identity = 928120153323113/1600000000000000; all independent-copy moments nonnegative
+
+Separate direct trace/parity computation:
+All 2902 Q3 masks: signed, unsigned, random-signed fourth traces agree; max changed cube size=8
+Q4: 24 edges, 0 parity-changing Q3s, fourth trace=240
+Q5: 56 edges, 0 parity-changing Q3s, fourth trace=688
+Q6: 132 edges, 0 parity-changing Q3s, fourth trace=1944
+Q9: 1532 edges, 0 parity-changing Q3s, fourth trace=33656
+Layered Q7: 224 edges, 0 parity-changing Q3s, fourth trace=3136
+Layered Q10: 2560 edges, 0 parity-changing Q3s, fourth trace=51200
+Counterexample: 19-edge maximal Q4, mask 71eaee96, empty=2, opposite-two=1, changed Q3s=3
