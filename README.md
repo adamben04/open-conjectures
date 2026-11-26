@@ -13,6 +13,9 @@ Every entry includes:
 | # | Problem | Area | Result | Lean 4 | Directory |
 |---:|---|---|---|---|---|
 | 1 | **Graffiti.pc Conjecture #369** *(Written on the Wall II, 2009)* | Graph Theory (Trees) | Disproved (exact minimum 29-vertex tree + unbounded infinite family) | ✅ Verified (`Graffiti369.lean`) | [`results/graffiti-pc-369/`](results/graffiti-pc-369/) |
+| 2 | **Graffiti.pc Conjecture #382d** *(Written on the Wall II, 2010)* | Graph Theory (2-Domination) | Disproved (19-vertex diameter-2 witness: $\gamma_2 = 6 > 5$) | ✅ Verified (`Graffiti2Dom.lean`) | [`results/graffiti-pc-382d-400c/`](results/graffiti-pc-382d-400c/) |
+| 3 | **Graffiti.pc Conjecture #400c** *(Written on the Wall II, 2010)* | Graph Theory (2-Domination) | Disproved (40-vertex witness with $\mathrm{disp}_{\min}=9$: $\gamma_2 = 8 > 7$) | ✅ Verified (`Graffiti2Dom.lean`) | [`results/graffiti-pc-382d-400c/`](results/graffiti-pc-382d-400c/) |
+| 4 | **Loopy Polynomial Problems 11.1 & 11.2 (looped)** *(Kirillov–Nenashev–Shapiro–Vaintrob, `arXiv:2609.07728v2`)* | Algebraic Combinatorics (Graph Polynomials) | Minimal 5- and 6-vertex looped witnesses separating $\widehat{\mathcal{L}}, U^{\mathrm{ext}}, U, \mathcal{V}, \mathsf{GD}, Z$ *(sharpening `trureturing` PR #8604)* | ✅ Verified (`LoopyCounterexamples.lean`) | [`results/loopy-polynomial-2609-07728/`](results/loopy-polynomial-2609-07728/) |
 
 ## Repository Layout
 
